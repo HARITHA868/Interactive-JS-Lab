@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GhumaGhuma | Campus Canteen</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+        <a href="#home" class="brand">
+            <img
+                src="images/logo.jpg"
+                alt="GhumaGhuma"
+                class="brand-logo"
+            >
+
+            <div class="brand-info">
+                <span class="brand-small">A LITTLE TASTE OF HAPPINESS</span>
+                <h2>ఘుమఘుమ<span class="brand-dot">.</span></h2>
+                <p>CAMPUS FOOD STUDIO</p>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#menu" class="nav-link">The Menu</a>
+            <a href="#js-lab" class="nav-link">JS Lab</a>
+            <a href="#cart" class="nav-link">My Cart <span>↗</span></a>
+        </nav>
+
+        <a href="#menu" class="order-btn">
+            <span class="order-label">HUNGRY?</span>
+            Explore Menu <span class="order-arrow">↗</span>
+        </a>
+
+    </div>
+    <div class="gold-line"></div>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">✦ FRESHLY MADE · HEARTFULLY SERVED ✦</p>
+
+            <h1>Good Food.<br>
+                <span>Great Mood.</span>
+            </h1>
+
+            <p class="hero-description">
+                From your favourite biryani to crispy dosa,
+                every bite brings a little happiness to your campus.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="primary-btn">Explore Our Menu <span>→</span></a>
+                <button class="outline-btn" id="welcomeBtn">Welcome Me ✨</button>
+            </div>
+
+            <div class="hero-stats">
+                <div><strong>06+</strong><small>Food Favourites</small></div>
+                <div><strong>Fresh</strong><small>Made With Love</small></div>
+                <div><strong>100%</strong><small>Happy Bites</small></div>
+            </div>
+        </div>
+
+        <div class="hero-badge">
+            <span>♥</span>
+            <div><strong>Made with love</strong><small>Served with happiness</small></div>
+        </div>
+
+        <a href="#menu" class="scroll-note">SCROLL TO TASTE <span>↓</span></a>
+    </section>
+
+    <section class="intro section-pad">
+        <p class="eyebrow">WELCOME TO GHUMAGHUMA</p>
+        <h2>Every meal has a <span>story.</span></h2>
+        <p>Good food, warm moments, and little reasons to smile.
+           Discover your next campus favourite.</p>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">MADE FOR YOUR CRAVINGS</p>
+                <h2>Explore Our <span>Menu</span></h2>
+            </div>
+            <p>Choose your favourite.<br>We’ll take care of the rest.</p>
+        </div>
+
+        <div class="menu-tools">
+            <input type="search" id="searchInput"
+                   placeholder="🔍  Search your favourite food..."
+                   aria-label="Search food">
+
+            <div class="filters">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Rice">Rice</button>
+                <button class="filter-btn" data-category="South Indian">South Indian</button>
+                <button class="filter-btn" data-category="Snacks">Snacks</button>
+                <button class="filter-btn" data-category="Drinks">Drinks</button>
+            </div>
+        </div>
+
+        <div id="foodMenu" class="food-grid"></div>
+    </section>
+
+    <section class="lab-section section-pad" id="javascript-lab">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">LEARN BY INTERACTING</p>
+                <h2>JavaScript <span>Playground</span></h2>
+            </div>
+            <p>Variables, functions, events and popup boxes<br>in one interactive page.</p>
+        </div>
+
+        <div class="lab-grid">
+            <article class="lab-card">
+                <span class="lab-number">01</span>
+                <h3>Variables & Scope</h3>
+                <p>Explore let, const, and scope.</p>
+                <button class="secondary-btn" id="scopeBtn">Explore Scope</button>
+                <p class="output" id="scopeOutput">Your result appears here.</p>
+            </article>
+
+            <article class="lab-card">
+                <span class="lab-number">02</span>
+                <h3>JavaScript Functions</h3>
+                <p>Try different function types.</p>
+                <div class="button-stack">
+                    <button class="secondary-btn" id="declarationBtn">Function Declaration</button>
+                    <button class="secondary-btn" id="expressionBtn">Function Expression</button>
+                    <button class="secondary-btn" id="arrowBtn">Arrow Function</button>
+                    <button class="secondary-btn" id="anonymousBtn">Anonymous Function</button>
+                    <button class="secondary-btn" id="iifeBtn">IIFE</button>
+                </div>
+                <p class="output" id="functionOutput">Click a function button.</p>
+            </article>
+
+            <article class="lab-card">
+                <span class="lab-number">03</span>
+                <h3>Mouse Events</h3>
+                <p>Click, double-click or move your mouse.</p>
+                <button class="secondary-btn" id="eventBtn">Click Me</button>
+                <button class="secondary-btn" id="doubleClickBtn">Double-click Me</button>
+                <div class="event-box" id="mouseBox">Move your mouse here!</div>
+                <p class="output" id="mouseOutput">Waiting for an event...</p>
+            </article>
+
+            <article class="lab-card">
+                <span class="lab-number">04</span>
+                <h3>Keyboard & Form Events</h3>
+                <label for="keyboardInput">Type something:</label>
+                <input id="keyboardInput" type="text" placeholder="Type here...">
+                <p class="output" id="keyboardOutput">Keyboard event appears here.</p>
+
+                <form id="demoForm">
+                    <label for="demoName">Your name:</label>
+                    <input id="demoName" type="text" placeholder="Enter your name" required>
+                    <button class="secondary-btn" type="submit">Submit Form</button>
+                </form>
+                <p class="output" id="formOutput">Form result appears here.</p>
+            </article>
+
+            <article class="lab-card">
+                <span class="lab-number">05</span>
+                <h3>Event Triggers</h3>
+                <p>Trigger events and remove a listener.</p>
+                <button class="secondary-btn" id="triggerBtn">Trigger Event</button>
+                <button class="secondary-btn" id="removeListenerBtn">Remove Listener</button>
+                <p class="output" id="triggerOutput">Waiting for event trigger.</p>
+            </article>
+
+            <article class="lab-card">
+                <span class="lab-number">06</span>
+                <h3>Popup Boxes</h3>
+                <p>Test JavaScript alert, confirm and prompt.</p>
+                <div class="button-stack">
+                    <button class="secondary-btn" id="alertBtn">Alert Box</button>
+                    <button class="secondary-btn" id="confirmBtn">Confirm Box</button>
+                    <button class="secondary-btn" id="promptBtn">Prompt Box</button>
+                </div>
+                <p class="output" id="popupOutput">Choose a popup.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="cart-section section-pad" id="cart">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">YOUR FOOD, YOUR WAY</p>
+                <h2>Your Shopping <span>Cart</span></h2>
+            </div>
+            <p>Review your items<br>before placing your order.</p>
+        </div>
+
+        <div class="cart-layout">
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Your cart is waiting for something delicious! 🍽️</p>
+            </div>
+
+            <aside class="bill-card">
+                <h3>Order Summary</h3>
+                <div class="bill-line"><span>Subtotal</span><strong id="subtotal">₹0.00</strong></div>
+                <div class="bill-line"><span>Discount (10%)</span><strong id="discount">₹0.00</strong></div>
+                <div class="bill-line"><span>GST (5%)</span><strong id="gst">₹0.00</strong></div>
+                <div class="bill-line grand-total"><span>Grand Total</span><strong id="grandTotal">₹0.00</strong></div>
+                <button id="placeOrderBtn" class="primary-btn full-btn">Place My Order →</button>
+                <p class="bill-note">♡ Fresh food, happy heart.</p>
+            </aside>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="#home" class="footer-logo">ఘుమఘుమ <span>♥</span></a>
+    <p>Made with love, served with happiness.</p>
+    <p class="copyright">© 2026 GhumaGhuma Campus Canteen · Interactive JavaScript Lab</p>
+</footer>
+
+</body>
+</html>
