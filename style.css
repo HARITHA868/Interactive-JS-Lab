@@ -353,12 +353,11 @@ button {
     border-radius: 9px;
     overflow: hidden;
     border: 1px solid #ecdfd0;
-    transition: transform .25s, box-shadow .25s;
+    transform-style: preserve-3d;
+    transition: box-shadow .25s;
 }
-
 .food-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 18px 38px #4b241615;
+    box-shadow: 0 18px 38px #4b241640;
 }
 
 .food-card img {
