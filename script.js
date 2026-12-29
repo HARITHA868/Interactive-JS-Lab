@@ -496,3 +496,28 @@ renderMenu();
 renderCart();
 
 console.log("Welcome to " + canteenName + "!");
+// 27. LIBRARY 1 - TYPEWRITER.JS
+
+const typewriter = new Typewriter(
+    getElement("typing-text"),
+    {
+        loop: true,
+        delay: 75,
+        deleteSpeed: 40
+    }
+);
+
+typewriter
+    .typeString("Welcome to GhumaGhuma!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Order Your Favourite Food!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Fresh Food, Happy Campus!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Good Food. Great Mood.")
+    .pauseFor(1500)
+    .deleteAll()
+    .start();

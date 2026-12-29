@@ -995,3 +995,18 @@ footer .copyright {
         font-size: 10px;
     }
 }
+/* ===== LIBRARY 1: TYPEWRITER.JS ===== */
+
+#typing-text {
+    color: #e7c47c;
+    font-size: clamp(16px, 2.5vw, 23px);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    min-height: 40px;
+    margin-bottom: 15px;
+}
+
+.Typewriter__cursor {
+    color: #f0cb83;
+    font-weight: 400;
+}
